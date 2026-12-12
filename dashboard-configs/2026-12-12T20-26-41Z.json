@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "group",
+    "repos": [
+      "SwEnt-FestivAR/FestivAR",
+      "SamiPr0/PoolTrack",
+      "AlphaXT38G/notes_ba5",
+      "AlphaXT38G/notes-engine",
+      "SamiPr0/test",
+      "SamiPr0/android-lab-Navigation",
+      "SamiPr0/android-lab-Unscramble"
+    ]
+  },
+  "settings": {
+    "timezone": "Europe/Berlin",
+    "account": "SamiPr0"
+  }
+}
