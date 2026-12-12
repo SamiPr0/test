@@ -1,3 +1,10 @@
+<!-- dashboard-banner:start (kept up to date by the builds) -->
+<p align="center">
+  <a href="https://samipr0.github.io/test/"><img src="https://samipr0.github.io/test/banner.svg" alt="Open the dashboard" width="640"></a><br>
+  <a href="https://samipr0.github.io/test/"><b>https://samipr0.github.io/test/</b></a>
+</p>
+<!-- dashboard-banner:end -->
+
 # Dashboard starter
 
 Template for your own **GitHub dashboard**: a static site, hosted for free on GitHub Pages, about any public
